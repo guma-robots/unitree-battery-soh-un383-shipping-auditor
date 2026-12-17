@@ -1,0 +1,13 @@
+{
+  "pack_id": "g1_used_pack_grade_a_48pt_01",
+  "platform_profile": "g1",
+  "soh_pct": 94.2,
+  "cycle_count": 72,
+  "pack_wh": 288.0,
+  "packing_instruction": "PI965",
+  "shipping_soc_pct": 28.0,
+  "un383_report_present": true,
+  "msds_present": true,
+  "swelling_or_damage": false,
+  "cell_voltages_mv": [3642, 3646, 3644, 3641, 3647, 3643, 3645, 3642]
+}

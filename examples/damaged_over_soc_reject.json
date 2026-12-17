@@ -1,0 +1,13 @@
+{
+  "pack_id": "broken_drift_oversoc_reject_09",
+  "platform_profile": "b2",
+  "soh_pct": 66.5,
+  "cycle_count": 1120,
+  "pack_wh": 2250.0,
+  "packing_instruction": "PI965",
+  "shipping_soc_pct": 52.0,
+  "un383_report_present": false,
+  "msds_present": false,
+  "swelling_or_damage": true,
+  "cell_voltages_mv": [3510, 3598, 3515, 3520, 3518, 3524]
+}

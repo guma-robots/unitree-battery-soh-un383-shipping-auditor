@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "unitree-battery-soh-un383-shipping-auditor"
+version = "1.0.0"
+description = "Zero-dependency Python Unitree G1/R1/H1/Go2/B2 battery SOH grading, cell delta-mV imbalance, Wh & IATA PI965/PI967 UN38.3 air-shipping auditor."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [
+  { name = "GUMA Robots Engineering", email = "opensource@lllrobots.com" }
+]
+keywords = ["unitree", "unitree-g1", "unitree-go2", "unitree-b2", "battery-soh", "un383", "iata-pi965", "pi967", "robotics"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering",
+]
+
+[project.scripts]
+unitree-battery-un383 = "unitree_battery_auditor.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
