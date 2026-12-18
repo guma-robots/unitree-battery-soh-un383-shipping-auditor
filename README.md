@@ -9,6 +9,19 @@
 
 A pure-Python, zero-dependency CLI for Unitree `G1 / R1 / H1 / Go2 / B2` buyers, show fleets, and pre-owned inspection labs. Audit battery State of Health (`SOH %`) and 48-point pre-owned grading (`A / B / C / REJECT`), catch cell voltage drift (`delta-mV`), verify `UN38.3` / `MSDS` paperwork, and validate `IATA PI965` (`<= 30% SoC`, Cargo Aircraft Only) vs. `PI967` air-shipping rules before booking international freight.
 
+
+<!-- R48_2026_VISUAL_HERO:START -->
+<div align="center">
+  <table>
+    <tr>
+      <td width="50%" align="center"><img src="https://www.lllrobots.com/assets/media/real_20261218_illumina_ciie_show.webp" alt="Unitree G1 air-case logistics and event setup 2026"><br><sub><strong>2026 Real Hardware Field Clip</strong> · <a href="https://www.lllrobots.com/studio-demo/?utm_source=github&utm_medium=readme_r48&utm_campaign=unitree-battery-soh-un383-shipping-auditor">Robots Studio Sandbox</a></sub></td>
+      <td width="50%" align="center"><img src="https://robotandpet.com/api/v1/assets/real-shots/b2-hz-front.webp" alt="Unitree B2 UN38.3 battery logistics audit"><br><sub><strong>Export, Duty &amp; 48-Pt Used Guides</strong> · <a href="https://robotandpet.com/en/guides/eu-ce-vat-ddp-robot-import.html?utm_source=github&utm_medium=readme_r48&utm_campaign=unitree-battery-soh-un383-shipping-auditor">EU CE/DDP Guide</a> · <a href="https://robotandpet.com/guides/faq.html?utm_source=github&utm_medium=readme_r48&utm_campaign=unitree-battery-soh-un383-shipping-auditor">中文 FAQ</a></sub></td>
+    </tr>
+  </table>
+  <p><strong>30-Second Quickstart:</strong> <code>git clone https://github.com/guma-robots/unitree-battery-soh-un383-shipping-auditor.git && cd unitree-battery-soh-un383-shipping-auditor && PYTHONPATH=src python3 -m unittest discover -s tests</code></p>
+  <p><a href="https://www.lllrobots.com/daq-demo/?utm_source=github&utm_medium=readme_r48&utm_campaign=unitree-battery-soh-un383-shipping-auditor"><strong>DAQ Center (No Login)</strong></a> · <a href="https://www.lllrobots.com/motion-demo/?utm_source=github&utm_medium=readme_r48&utm_campaign=unitree-battery-soh-un383-shipping-auditor"><strong>Motion Studio Demo</strong></a> · <a href="https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=readme_r48&utm_campaign=unitree-battery-soh-un383-shipping-auditor"><strong>GUMA Fleet Quote</strong></a> · <a href="https://robotandpet.com/en/guides/brand-unitree.html?utm_source=github&utm_medium=readme_r48&utm_campaign=unitree-battery-soh-un383-shipping-auditor"><strong>JiFuBao Unitree 48-Pt Guide</strong></a></p>
+</div>
+<!-- R48_2026_VISUAL_HERO:END -->
 ## Inspection & Air-Freight Audit Gates
 
 | Check Dimension | Threshold / Rule | Audit Outcome |
